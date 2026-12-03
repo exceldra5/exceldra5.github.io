@@ -1,5 +1,7 @@
 papers:
   - title: "NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots"
-    authors: "Chaehyeuk Lee<sup>*</sup>, <b>Sooyong Shin<sup>*</sup></b>, Sehyeon Yoon<sup>*</sup>, Youngsun JAE<sup>*</sup>, Jinmyoung Lee, Seula Lee, Tu Vo, Sheir A. Zaheer, Chan Y. Park"
+    authors: "Chaehyeuk Lee<sup>*</sup>, Sehyeon Yoon<sup>*</sup>, <b>Sooyong Shin<sup>*</sup></b>, Youngsun Je<sup>*</sup>, Jinmyoung Lee, Seula Lee, Tu Vo, Sheir A. Zaheer, Chan Y. Park"
     venue: "<b>NeurIPS 2026</b> Evaluations & Datasets Track (Poster)"
+    paper_pdf: "https://arxiv.org/abs/2612.03322"
+    code: "https://github.com/kc-ml2/NavOCR"
     figure: "/assets/publications/navocr_example.jpg"
